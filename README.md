@@ -6,9 +6,9 @@ AI-powered photo selection pipeline for Georgia Tech's Hacklytics. Processes 2â€
 
 ## How to get started
 
-git clone https://github.com/abelm17/Hacklytics2026
+git clone https://github.com/abelm17/HacklyticsSubmission2026
 
-cd Hacklytics2026
+cd HacklyticsSubmission2026
 
 ### 1. Install dependencies
 ```bash
